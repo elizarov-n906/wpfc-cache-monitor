@@ -1,12 +1,12 @@
 # WPFC Cache Monitor
-# Плагин WPFC Cache Monitor. Мониторинг состояния и статистика кеша WP Fastest Cache
+
 <p align="center">
   <img src="assets/banner-1544x500.png" alt="WPFC Cache Monitor — мониторинг кеша WP Fastest Cache" width="100%" style="max-width: 100%;">
 </p>
 
 <div align="center">
 
-## Мониторинг состояния, статистика и просмотр файлов кеша WP Fastest Cache
+## Плагин WPFC Cache Monitor. Мониторинг состояния и статистика кеша WP Fastest Cache
 
 **WPFC Cache Monitor** — легковесный инструмент для администраторов WordPress, использующих плагин WP Fastest Cache. Позволяет в реальном времени оценивать размер кеша, количество файлов и просматривать последние закэшированные страницы без нагрузки на сервер.
 
